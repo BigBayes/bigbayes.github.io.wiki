@@ -1,4 +1,4 @@
-* Workshop on Bayesian Inference for Big Data ([[BIBiD 2015]])
+Workshop on Bayesian Inference for Big Data ([[BIBiD 2015]])
 
 EPSRC funded project software releases:
 * https://github.com/BigBayes/SGRLD
