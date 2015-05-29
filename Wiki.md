@@ -1,1 +1,1 @@
-* Workshop on Bayesian Inference for Big Data [[BIBiD 2015]]
+* Workshop on Bayesian Inference for Big Data ([[BIBiD 2015]])
