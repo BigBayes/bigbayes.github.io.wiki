@@ -9,7 +9,7 @@ The organizers are funded by joint NSF-EPSRC grants.  The NSF grant is lead by M
 * How to get there: Sign in and enter next door at [Sherrington Building, Physiology] (https://www.google.co.uk/maps/place/Sherrington+Building,+Dept+of+Physiology,+Anatomy+and+Genetics+(DPAG)/@51.759708,-1.254807,17z/data=!3m1!4b1!4m2!3m1!1s0x4876c6a99ab39dd9:0x9e3c923bcd06c845), up to first floor, turn right and following the corridor to OCGF, then up stairs/elevator to 3rd floor.
 
 
-### [[Schedule]]
+## Schedule
 
 +    0850-0900    --- Welcome ---
 +    0900-0925    [[Max Welling]]
