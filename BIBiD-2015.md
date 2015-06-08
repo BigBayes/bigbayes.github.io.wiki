@@ -16,16 +16,16 @@ The organizers are funded by joint NSF-EPSRC grants.  The NSF grant is lead by M
 +    0925-0950    [[Remi Bardenet]]
 +    0950-1015    [[Heiko Strathmann, Dino Sejdinovic]]
 +    1015-1045    --- Break ---
-+    1045-1110    [[Babak Shahbaba]]
-+    1110-1135    [[Maurizio Filippone]]
-+    1135-1200    [[Sebastian Vollmer]]
-+    1200-1225    [[Richard Everitt]]
++    1045-1110    [[Richard Everitt]]
++    1110-1135    [[Babak Shahbaba]]
++    1135-1200    [[Maurizio Filippone]]
++    1200-1225    [[Sebastian Vollmer]]
 +    1225-1345    --- Lunch ---
 +    1345-1410    [[Christophe Andrieu]]
 +    1410-1435    [[Jakub Kominiarczuk]]
-+    1435-1500    [[Anthony Lee]]
++    1435-1500    [[Pierre Jacob]]
 +    1500-1530    --- Break ---
-+    1530-1555    [[Pierre Jacob]]
++    1530-1555    [[Anthony Lee]]
 +    1555-1620    [[Yee Whye Teh]]
 +    1620-1645    [[Zoubin Ghahramani]]
 +    1645-1730    --- Discussion ---
