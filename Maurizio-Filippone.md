@@ -1,4 +1,3 @@
-# Maurizio Filippone
 ## Scaling Bayesian Inference for Gaussian Processes using the Stochastic Gradient Langevin Dynamics algorithm
 
 
