@@ -1,4 +1,3 @@
-# Richard Everitt
 ## An overview of noisy MCMC and SMC
 
 Abstract:
