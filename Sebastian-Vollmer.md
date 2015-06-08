@@ -1,4 +1,3 @@
-# Sebastian Vollmer
 ## Stochastic gradient methods for estimating expectations
 
 Stochastic gradient methods have had great impact on tuning large scale models such as deep learning. This talk describes recent results of the use stochastic gradient methods for approximating expectation with respect to probability distributions.
