@@ -1,4 +1,3 @@
-# Pierre Jacob
 ## Estimation of the derivatives of the log-likelihood in latent variable models
 
 Ionides, King et al. (Inference for nonlinear dynamical systems, PNAS 103) have
