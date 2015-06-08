@@ -1,4 +1,3 @@
-# Max Welling
 ## Approximate Bayesian Computation with Noisy Gradients: From Big Data to Complex Simulations
 
 Bayesian inference is a natural and elegant tool to handle uncertainty. Unfortunately,
