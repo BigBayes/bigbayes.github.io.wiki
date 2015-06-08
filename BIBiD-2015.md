@@ -9,19 +9,23 @@ The organizers are funded by joint NSF-EPSRC grants.  The NSF grant is lead by M
 * How to get there: Sign in and enter next door at [Sherrington Building, Physiology] (https://www.google.co.uk/maps/place/Sherrington+Building,+Dept+of+Physiology,+Anatomy+and+Genetics+(DPAG)/@51.759708,-1.254807,17z/data=!3m1!4b1!4m2!3m1!1s0x4876c6a99ab39dd9:0x9e3c923bcd06c845), up to first floor, turn right and following the corridor to OCGF, then up stairs/elevator to 3rd floor.
 
 
-### Speakers
-* Christophe Andrieu
-* Jakub Kominiarczuk
-* Max Welling
-* Babak Shahbaba
-* Maurizio Filippone
-* Sebastian Vollmer
-* Richard Everitt
-* Yee Whye Teh
-* Remi Bardenet 
-* Anthony Lee
-* Pierre Jacob
-* Dino Sejdinovic, Heiko Strathmann
-* Zoubin Ghahramani 
+### [[Schedule]]
 
-### Schedule
++    0850-0900    --- Welcome ---
++    0900-0925    [[Max Welling]]
++    0925-0950    [[Remi Bardenet]]
++    0950-1015    [[Heiko Strathmann, Dino Sejdinovic]]
++    1015-1045    --- Break ---
++    1045-1110    [[Babak Shahbaba]]
++    1110-1135    [[Maurizio Filippone]]
++    1135-1200    [[Sebastian Vollmer]]
++    1200-1225    [[Richard Everitt]]
++    1225-1345    --- Lunch ---
++    1345-1410    [[Christophe Andrieu]]
++    1410-1435    [[Jakub Kominiarczuk]]
++    1435-1500    [[Anthony Lee]]
++    1500-1530    --- Break ---
++    1530-1555    [[Pierre Jacob]]
++    1555-1620    [[Yee Whye Teh]]
++    1620-1645    [[Zoubin Ghahramani]]
++    1645-1730    --- Discussion ---
