@@ -13,7 +13,7 @@ The organizers are funded by joint NSF-EPSRC grants.  The NSF grant is lead by M
 ## Schedule
 
 +    0850-0900    --- Welcome ---
-+    0900-0925    [[Max Welling]]
++    0900-0925    [[Sinan Yildrim]] (Unfortunately [[Max Welling]] has had to cancel his trip)
 +    0925-0950    [[Remi Bardenet]]
 +    0950-1015    [[Heiko Strathmann, Dino Sejdinovic]]
 +    1015-1045    --- Break ---
