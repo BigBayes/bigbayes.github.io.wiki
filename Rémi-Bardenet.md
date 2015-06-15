@@ -1,6 +1,6 @@
 ## On MCMC methods for tall data
 Joint work w/ Arnaud Doucet and Chris Holmes, Univ. Oxford, UK
-http://arxiv.org/abs/1505.02827
+Preprint available at http://arxiv.org/abs/1505.02827
  
 Markov chain Monte Carlo methods are often deemed too computationally
 intensive to be of any practical use for big data applications, and
