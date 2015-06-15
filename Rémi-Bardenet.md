@@ -1,5 +1,5 @@
 ## On MCMC methods for tall data
-Joint work w/ Arnaud Doucet and Chris Holmes, Univ. Oxford. The slides are a subset of the following preprint http://arxiv.org/abs/1505.02827
+The slides are a subset of the following preprint http://arxiv.org/abs/1505.02827
  
 Markov chain Monte Carlo methods are often deemed too computationally
 intensive to be of any practical use for big data applications, and
@@ -21,3 +21,5 @@ to propose subsampling-based methods which display good performance in
 scenarios where the Bernstein-von Mises approximation of the target posterior distribution is
 excellent. It remains an open challenge to develop such methods in
 scenarios where the Bernstein-von Mises approximation is poor.
+
+Joint work w/ Arnaud Doucet and Chris Holmes, Univ. Oxford. 
