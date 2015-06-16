@@ -5,4 +5,5 @@ One challenge in inference for large, or otherwise complex, datasets is the desi
 Papers:
 
 http://www.e-publications.org/ims/submission/BEJ/user/submissionFile/16911?confirm=551ef11b
+
 http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/lee/sadm_preprint.pdf
