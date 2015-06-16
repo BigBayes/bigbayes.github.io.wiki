@@ -14,3 +14,9 @@ This work proposes Bayesian inference for GP regression using an adaptation of S
 This has the enormous advantage that dense linear systems can be solved iterating matrix-vector products that scale with the square of the number of data and are highly parallelisable.
 Furthermore, a novel unbiased linear systems solver is developed to accelerate the unbiased estimation of the gradient of the log-marginal likelihood needed by SGLD.
 The results demonstrate the possibility to enable scalable and exact (in a Monte Carlo sense) Bayesian inference for Gaussian processes.
+
+Paper:
+http://jmlr.org/proceedings/papers/v37/filippone15.pdf
+
+Slides:
+http://www.dcs.gla.ac.uk/~maurizio/Talks/bibid15_oxford.pdf
