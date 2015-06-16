@@ -18,5 +18,4 @@ The results demonstrate the possibility to enable scalable and exact (in a Monte
 Paper:
 http://jmlr.org/proceedings/papers/v37/filippone15.pdf
 
-Slides:
-http://www.dcs.gla.ac.uk/~maurizio/Talks/bibid15_oxford.pdf
+<a href="http://www.dcs.gla.ac.uk/~maurizio/Talks/bibid15_oxford.pdf" target=_blank>Slides</a>
