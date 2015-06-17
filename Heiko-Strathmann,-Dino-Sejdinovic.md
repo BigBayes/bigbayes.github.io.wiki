@@ -5,3 +5,5 @@ A key quantity of interest in Bayesian inference are expectations of functions w
 Paper <http://arxiv.org/abs/1501.03326>
 
 Speaker website <http://herrstrathmann.de/>
+
+[http://herrstrathmann.de/wp-content/uploads/2015/03/2015-06-15-big_bayes_oxford_slides.pdf][Slides]
