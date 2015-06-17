@@ -17,4 +17,4 @@ The results demonstrate the possibility to enable scalable and exact (in a Monte
 
 <a href="http://jmlr.org/proceedings/papers/v37/filippone15.pdf" target=_blank>ICML Paper</a>
 
-<a href="http://www.dcs.gla.ac.uk/~maurizio/Talks/bibid15_oxford.pdf" target=_blank>Slides</a>
+<a href="http://www.dcs.gla.ac.uk/~maurizio/Talks/bibid15_oxford.pdf" target=_blank>Slides</a> (open with acrobat reader to see the animations)
