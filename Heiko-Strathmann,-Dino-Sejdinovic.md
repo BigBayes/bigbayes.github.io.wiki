@@ -6,4 +6,6 @@ Paper <http://arxiv.org/abs/1501.03326>
 
 Speaker website <http://herrstrathmann.de/>
 
-[http://herrstrathmann.de/wp-content/uploads/2015/03/2015-06-15-big_bayes_oxford_slides.pdf][Slides]
+[Slides](http://herrstrathmann.de/wp-content/uploads/2015/03/2015-06-15-big_bayes_oxford_slides.pdf)
+
+[Blog post](http://herrstrathmann.de/unbiased-bayes-for-big-data-paths-of-partial-posteriors/)
